@@ -1,2 +1,43 @@
-# Capstone_3
-EmporiUm Power BI Sales Analysis
+# Capstone 3 – EmporiUm Power BI Sales Analysis
+
+## Project Overview
+This project analyzes EmporiUm sales data from 2022–2025 using Microsoft Power BI. The goal is to identify sales trends, evaluate product category performance, and provide insights to support regional sales decisions.
+
+## Assigned Region
+- **Region:** East
+- **Regional Director:** Ana Jilani
+- **States:** New York and Connecticut
+- **Reporting Period:** 2022–2025
+
+## Analysis and Visualizations
+The Power BI report includes:
+
+1. **Sales Trends Over Time:** Tracks East Region sales performance from 2022 through 2025.
+2. **Sales Performance by Category:** Compares revenue across product categories.
+3. **Top 10 Best-Selling Books:** Identifies the highest-selling general books and their authors in the East Region, excluding textbooks.
+4. **Sales Distribution by State:** Compares sales between New York and Connecticut.
+5. **Sales Insights:** Highlights key findings and opportunities based on the data.
+
+## Key Findings
+- New York generated approximately **$4.33 million** in sales, representing **64.42%** of East Region sales.
+- Connecticut generated approximately **$2.39 million**, representing **35.58%**.
+- Technology & Accessories was the strongest-performing product category.
+- Harry Potter and the Sorcerer's Stone by J.K. Rowling was the top-selling book in the East Region.
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- Excel
+- GitHub
+
+## Project Files
+- `Murillo_capstone3.pbix` – Power BI report
+- `Data/` – Source datasets used for the analysis
+
+## Project Presentation
+**Video Presentation: Coming soon...
+
+---
+
+**Author:** Erik Murillo  
+**Project:** Year Up United – Data Analytics Capstone 3
