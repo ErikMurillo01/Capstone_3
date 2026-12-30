@@ -35,7 +35,7 @@ The Power BI report includes:
 - `Data/` – Source datasets used for the analysis
 
 ## Project Presentation
-**Video Presentation: Coming soon...
+**https://yearuptemp-my.sharepoint.com/:v:/g/personal/emurillo_my_yearupunited_org/IQDj_Zgr01XzSZY-Mki97auUAfa61y8SAEu1jIXET1wjnqg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ecWwey
 
 ---
 
