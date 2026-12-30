@@ -40,9 +40,10 @@ The Power BI report includes:
 ---
 ## Final Presentation Materials
 
-- `Emporium_East_Region_5_Minute_Presentation_FINAL.pptx` – In-class presentation.
-- `Emporium_East_Region_10_Minute_Presentation_FINAL.pptx` – Full project presentation.
-- `Murillo_capstone3.pbix` – Completed Power BI report.
+Emporium_East_Region_5_Minute_Presentation_FINAL.pptx – In-class presentation.
+Emporium_East_Region_10_Minute_Presentation_FINAL.pptx – Full project presentation.
+Murillo_capstone3.pbix – Completed Power BI report.
+
 
 **Author:** Erik Murillo  
 **Project:** Year Up United – Data Analytics Capstone 3
