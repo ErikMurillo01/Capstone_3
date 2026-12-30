@@ -38,6 +38,11 @@ The Power BI report includes:
 **https://yearuptemp-my.sharepoint.com/:v:/g/personal/emurillo_my_yearupunited_org/IQDj_Zgr01XzSZY-Mki97auUAfa61y8SAEu1jIXET1wjnqg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CG34Yr
 
 ---
+## Final Presentation Materials
+
+- `Emporium_East_Region_5_Minute_Presentation_FINAL.pptx` – In-class presentation.
+- `Emporium_East_Region_10_Minute_Presentation_FINAL.pptx` – Full project presentation.
+- `Murillo_capstone3.pbix` – Completed Power BI report.
 
 **Author:** Erik Murillo  
 **Project:** Year Up United – Data Analytics Capstone 3
